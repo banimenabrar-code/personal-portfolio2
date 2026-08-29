@@ -1,0 +1,79 @@
+html{
+    scroll-behavior: smooth;
+}
+@keyframes fadeup {
+    from{
+        opacity: 0;
+        transform: translatex(-200px);
+    }
+    to{
+        opacity: 1;
+        transform: translatex(100);
+    }
+    
+}
+@keyframes noon {
+    from{
+        opacity: 0;
+        transform: translateY(40px) scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    
+}
+.toot{
+    animation: noon linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+.re{
+     animation: fadeup 1.3s ease-out forwards;
+}
+#btu{
+    transition: 0.5s;
+    box-shadow: 3px 2px 2px gray;
+}
+#btu:hover{
+    transform: translateY(-20px);
+    cursor: pointer;
+}
+body.active{
+    background-color: green;
+    color: red;
+}
+.reo{
+    transition: 0.3s;
+}
+.reo:active{
+    transform: translateY(10px);
+
+}
+.reo:hover{
+    transform: translateY(-10px);
+
+}
+#btu:focus{
+    transform: translateY(1px);
+}
+#jak{
+    transition: 0.5s;
+    cursor: pointer;
+}
+#jak:hover{
+    transform: translateY(-20px);
+}
+#hey{
+    animation: forwards fadeup 0.6s ease-out;
+}
+#she{
+    animation: forwards fedeup 0.3s ease-out;
+}
+.t{
+    font-size: 40px;
+    transition: 0.5s;
+}
+.t:hover{
+    transform: translateY(-10px);
+}
